@@ -1,4 +1,13 @@
 .venv/
+.env
+.env.*
+!.env.example
+.npmrc
+.pypirc
+*.pem
+*.key
+*.p12
+*.pfx
 .artifacts/
 .pytest_cache/
 .ruff_cache/
